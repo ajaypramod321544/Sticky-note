@@ -1,0 +1,58 @@
+.stickyNote-main{
+    width: 17rem;
+    border-style: solid;
+    border-radius: 0.5rem;
+    background-color: teal;
+}
+
+.note-header{
+    display: flex;
+    border-bottom-style:solid;
+    border-bottom-color: black;
+}
+
+.header-fst{
+    width: 10rem;
+    font-size: 15px;
+    font-weight: bold;
+}
+
+.header-sec{
+    width: 2rem;
+    font-size: 15px;
+    font-weight: bold;
+}
+
+.allign-sec{
+    padding-left: 0.25rem;
+    padding-right: 0.25rem;
+}
+
+.note-content{
+    min-height: 9rem;
+}
+
+.header-cls:hover{
+    width: 3rem;
+    font-size: 15px;
+    cursor: pointer;
+    font-weight: bold;
+    border-radius: 0.25rem;
+    background-color: #bbbaba;
+}
+
+.header-sec:hover{
+    font-size: 16px;
+    cursor: pointer;
+    font-weight: bold;
+    border-radius: 00.25rem;
+    background-color: #bbbaba;
+}
+
+.text-area{
+    border: none !important;
+    max-width: 16rem !important;
+    min-width: 16rem !important;
+    min-height: 8rem !important;
+    background-color: teal;
+}
